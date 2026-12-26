@@ -1,4 +1,4 @@
-<img src="./assets/header.png" width="100%" alt="José Gutiérrez. Desarrollador Full-Stack y Ciberseguridad.">
+<img src="./assets/portada.png" width="100%" alt="José Gutiérrez. Desarrollador Full-Stack y Ciberseguridad.">
 
 **Desarrollador Full-Stack y Analista de Ciberseguridad.** Fundador de [CodeGurex](https://codegurex.com/es/).
 
