@@ -1,12 +1,15 @@
-<img src="./assets/header.png" width="100%" alt="José Gutiérrez. Desarrollo full-stack y ciberseguridad. Fundador de CodeGurex, Manta, Ecuador.">
+<img src="./assets/header.png" width="100%" alt="José Gutiérrez. Desarrollador Full-Stack y Ciberseguridad.">
 
-Creo aplicaciones web y SaaS para negocios, y herramientas de seguridad que cualquiera puede probar. Diseño la base de datos, los permisos, la interfaz y el despliegue, y reviso la seguridad antes de entregar.
+**Desarrollador Full-Stack y Analista de Ciberseguridad.** Fundador de [CodeGurex](https://codegurex.com/es/).
 
-*I build web and SaaS applications for businesses, plus security tools anyone can try. [English site](https://codegurex.com/en/)*
+- **Full-stack:** Next.js, React, TypeScript, Node.js, PostgreSQL y Supabase.
+- **Ciberseguridad:** seguridad de aplicaciones y APIs (OWASP), control de acceso con Row Level Security, análisis de phishing y herramientas en Python.
+
+*Full-Stack Developer and Cybersecurity Analyst. [English site](https://codegurex.com/en/)*
 
 **[codegurex.com](https://codegurex.com/es/)** · **[LinkedIn](https://www.linkedin.com/in/gurexdev)** · **[gurex-gurex@outlook.com](mailto:gurex-gurex@outlook.com)**
 
-## Empieza por aquí
+## Proyecto destacado
 
 ```sh
 npx codegurex-path
@@ -34,11 +37,7 @@ El escáner es solo para equipos propios o con autorización.
 | [**BARBUS**](https://codegurex.com/es/projects/barbus/) | SaaS de gestión para barberías, con datos aislados por negocio | Producto propio |
 | [**BRISEL**](https://codegurex.com/es/projects/brisel-wholesale-catalog/) | Catálogo mayorista con pedido por WhatsApp | Cliente |
 | [**ADULAM**](https://codegurex.com/es/projects/adulam-medical-practice/) | Sitio de un consultorio médico con atención 24 horas | Cliente |
-| [**AlertManta**](https://alertmanta.com) | Noticias, alertas, clima y tráfico de Manta | Producto propio |
+| [**AlertManta**](https://alertmanta.com) | Medio digital local con mapa de alertas, clima y tráfico | Producto propio |
 | [**PREZ**](https://codegurex.com/es/projects/prez/) | Entrenamiento y nutrición para deportes de combate | En desarrollo |
-
-## Con qué trabajo
-
-TypeScript, Next.js, React, Python, PostgreSQL, Supabase con Row Level Security, Cloudflare y Linux.
 
 Los repositorios se pueden ver y usar según su licencia. Todos los derechos reservados.
